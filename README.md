@@ -22,6 +22,18 @@ It gives your team:
 - An **evaluation rubric** for measuring prompt quality
 - A **contribution workflow** so the library grows with your team
 
+## Topics
+- Prompt engineering
+- AI governance
+- Prompt templates
+- Customer service
+- Operations
+- HR
+- Marketing
+- Finance
+- Engineering
+- Workflow automation
+
 ---
 
 ## Who This Is For
@@ -94,13 +106,13 @@ Every prompt in this library is built using **CRISP** — a 5-part model for wri
 
 | Department | Status | Prompts |
 |------------|--------|---------|
-| Customer Service | ✅ Active | Complaint triage, Email response, Escalation decision |
-| Operations | ✅ Active | Incident summary, SLA breach alert, Ticket classification |
-| HR | ✅ Active | Interview question builder, Job description generator, Policy summary |
-| Marketing | ✅ Active | Campaign brief generator, Email subject line tester, Social copy writer |
-| Finance | ✅ Active | Budget variance explainer, Report summariser |
-| Engineering | ✅ Active | Bug report formatter, Code review assistant, Documentation generator |
-| Engineering | 🔜 Coming Soon | — |
+| Customer Service |  Active | Complaint triage, Email response, Escalation decision |
+| Operations |  Active | Incident summary, SLA breach alert, Ticket classification |
+| HR |  Active | Interview question builder, Job description generator, Policy summary |
+| Marketing |  Active | Campaign brief generator, Email subject line tester, Social copy writer |
+| Finance |  Active | Budget variance explainer, Report summariser |
+| Engineering |  Active | Bug report formatter, Code review assistant, Documentation generator |
+| Engineering |  Coming Soon | — |
 
 ---
 
