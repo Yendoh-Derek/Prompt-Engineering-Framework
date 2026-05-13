@@ -1,0 +1,9 @@
+# Python artifacts
+__pycache__/
+*.pyc
+
+# VS Code workspace
+.vscode/
+
+# macOS
+.DS_Store
